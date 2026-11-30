@@ -42,7 +42,8 @@ function verificarChute(){
     } else {if(chute < numeroSecreto){
             exibirTextoNaTela('p',`Você errou! O número secreto é maior que ${chute}.`);
             limparCampo()
-    }else {exibirTextoNaTela('p',`Você errou! O número secreto é menor que ${chute}.`);}
+    }else {exibirTextoNaTela('p',`Você errou! O número secreto é menor que ${chute}.`);
+          limparCampo();}
     }
     tentativa++;
 }
